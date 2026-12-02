@@ -1,0 +1,1 @@
+Get-Clipboard | Set-Content .\results_hierarchy_ablation\terminal_output.txt

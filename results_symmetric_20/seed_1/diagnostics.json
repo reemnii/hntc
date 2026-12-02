@@ -1,0 +1,25 @@
+{
+    "seed": 1,
+    "true_eta": 0.2,
+    "true_alpha": 0.0,
+    "estimated_eta": 0.1697182374225821,
+    "estimated_alpha": 0.10895839372998418,
+    "eta_uniform": 0.16971950525113172,
+    "actual_corruption": 0.19999291596564242,
+    "forward_anchor": {
+        "matrix_error": 0.7400116608648618,
+        "condition_number": 3.703464732619877
+    },
+    "forward_uniform": {
+        "matrix_error": 0.13560644010585285,
+        "condition_number": 1.218246951551661
+    },
+    "hntc": {
+        "matrix_error": 0.14093610186235278,
+        "condition_number": 1.225984618067199
+    },
+    "forward_oracle": {
+        "matrix_error": 0.0,
+        "condition_number": 1.2676056338028168
+    }
+}

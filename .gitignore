@@ -59,6 +59,7 @@ Thumbs.db
 
 results/
 results_ablation/
+results_ablation_seed0/
 results_estimated/
 results_hntc_seed0/
 results_multiseed/
