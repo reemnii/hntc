@@ -1,0 +1,44 @@
+{
+    "anchor": {
+        "matrix_error": 0.6355285832716313,
+        "condition_number": 6.370740552329923
+    },
+    "hntc": {
+        "matrix_error": 0.09119702889494816,
+        "condition_number": 1.9617723153522402
+    },
+    "forward_uniform": {
+        "matrix_error": 0.6685173104073181,
+        "condition_number": 1.6776398892906592
+    },
+    "forward_shuffled": {
+        "matrix_error": 0.6685174067927131,
+        "condition_number": 1.677639338673281
+    },
+    "parameters": {
+        "eta_uniform": 0.3826653360221493,
+        "eta_shuffled": 0.3826651506811615,
+        "alpha_shuffled": 3.219699422667471e-18,
+        "shuffled_hierarchy": [
+            2,
+            4,
+            3,
+            4,
+            2,
+            3,
+            2,
+            1,
+            4,
+            5,
+            2,
+            4,
+            1,
+            3,
+            0,
+            3,
+            1,
+            3,
+            1
+        ]
+    }
+}

@@ -1,0 +1,66 @@
+# =========================
+# Python virtual environments
+# =========================
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.pyc
+# =========================
+# Datasets and large arrays
+# =========================
+*.npz
+*.npy
+*.parquet
+data/
+datasets/
+5_HCS_Data/
+
+# =========================
+# Trained model checkpoints
+# =========================
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+
+# =========================
+# Cached predictions
+# =========================
+cache/
+cached_predictions/
+oof_cache/
+
+# =========================
+# IDE and operating system
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Sensitive information
+# =========================
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.log
+*.zip
+
+results/
+results_ablation/
+results_estimated/
+results_hntc_seed0/
+results_multiseed/
+results_oracle_seed0/
+.vscode/
